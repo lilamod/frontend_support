@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 340px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+  text-align: center;
+  color: #ff3f6c;
+}
+
+.option {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  position: relative;
+  cursor: pointer;
+}
+
+.option input[type="radio"] {
+  display: none;
+}
+
+.option label {
+  display: block;
+  cursor: pointer;
+}
+
+.label-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discount {
+  color: #ff3f6c;
+  font-weight: bold;
+}
+
+.original {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 0.85em;
+  margin-left: 8px;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 1.2em;
+}
+
+.tag {
+  background: #ff3f6c;
+  color: white;
+  font-size: 0.7em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
+.selectors {
+  margin: 16px 0;
+}
+
+.selectors > div {
+  margin-bottom: 8px;
+}
+
+.selectors select {
+  margin-right: 8px;
+  padding: 6px;
+}
+
+.hidden {
+  display: none;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer .delivery {
+  color: #ff3f6c;
+  font-weight: bold;
+  margin: 0;
+}
+
+.footer .total {
+  font-size: 1.2em;
+  margin: 8px 0;
+}
+
+button {
+  background: #ff3f6c;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.option .selectors {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}

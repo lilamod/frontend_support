@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>BOGO Offer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>YAY! It's BOGO</h2>
+        <div class="option" onclick="selectOption(1)">
+            <input type="radio" name="unit" id="unit1" value="1" checked>
+            <label for="unit1">
+                <div class="label-header">
+                    <span>1 Unit</span>
+                    <span class="discount">10% Off</span>
+                </div>
+                <div class="price">$10.00 <span class="original">$24.00</span></div>
+            </label>
+        </div>
+        <div class="option" onclick="selectOption(2)">
+            <input type="radio" name="unit" id="unit2" value="2">
+            <label for="unit2">
+                <div class="label-header">
+                    <span>2 Units</span>
+                    <span class="discount">20% Off</span>
+                    <span class="tag">MOST POPULAR</span>
+                </div>
+                <div class="price">$18.00 <span class="original">$48.00</span></div>
+            </label>
+            <div class="selectors hidden" id="selectors-2"></div> 
+        </div>
+        <div class="option" onclick="selectOption(3)">
+            <input type="radio" name="unit" id="unit3" value="3">
+            <label for="unit3">
+                <div class="label-header">
+                    <span>3 Units</span>
+                    <span class="discount">30% Off</span>
+                </div>
+                <div class="price">$24.00 <span class="original">$72.00</span></div>
+            </label>
+            <div class="selectors hidden" id="selectors-3"></div> 
+        </div>
+        <div class="footer">
+            <p class="delivery">Free Delivery</p>
+            <p class="total">Total: $<span id="total-price">10.00</span></p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

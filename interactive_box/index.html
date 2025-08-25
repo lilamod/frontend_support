@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bundle & Save</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Bundle & Save</h2>
+
+    <!-- 1 Pair -->
+    <div class="option" onclick="selectOption(1)">
+      <input type="radio" name="pair" id="pair1" value="1" checked>
+      <label for="pair1">
+        <div class="label-header">
+          <span>1 Pair</span>
+          <span class="discount">50% OFF</span>
+        </div>
+        <div class="price">DKK 195.00</div>
+      </label>
+    </div>
+
+    <!-- 2 Pair -->
+    <div class="option" onclick="selectOption(2)">
+      <input type="radio" name="pair" id="pair2" value="2">
+      <label for="pair2">
+        <div class="label-header">
+          <span>2 Pair</span>
+          <span class="discount">40% OFF</span>
+          <span class="tag">Most Popular</span>
+        </div>
+        <div class="price">DKK 345.00</div>
+      </label>
+      <div class="selectors hidden" id="selectors-2">
+        <div>#1 
+          <select>
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Colour</option>
+            <option>Black</option>
+            <option>White</option>
+          </select>
+        </div>
+        <div>#2 
+          <select>
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Colour</option>
+            <option>Black</option>
+            <option>White</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Pair -->
+    <div class="option" onclick="selectOption(3)">
+      <input type="radio" name="pair" id="pair3" value="3">
+      <label for="pair3">
+        <div class="label-header">
+          <span>3 Pair</span>
+          <span class="discount">60% OFF</span>
+        </div>
+        <div class="price">DKK 528.00</div>
+      </label>
+      <div class="selectors hidden" id="selectors-3">
+        <div>#1 
+          <select>
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Colour</option>
+            <option>Black</option>
+            <option>White</option>
+          </select>
+        </div>
+        <div>#2 
+          <select>
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Colour</option>
+            <option>Black</option>
+            <option>White</option>
+          </select>
+        </div>
+        <div>#3 
+          <select>
+            <option>Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select>
+          <select>
+            <option>Colour</option>
+            <option>Black</option>
+            <option>White</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="delivery">Free 2 Day Shipping</p>
+      <p class="total">Total: DKK <span id="total-price">195.00</span></p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
